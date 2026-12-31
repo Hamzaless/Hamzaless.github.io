@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "s001",
+      "title": "Alla Beni Pulla Beni",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s002",
+      "title": "Altın Gümüş Pırlanta",
+      "artist": "",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s003",
+      "title": "Ama Babacım",
+      "artist": "Fikret Kızılok",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s004",
+      "title": "Aman Aman",
+      "artist": "Duman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s005",
+      "title": "Amma Arkadaş",
+      "artist": "Erkin Koray",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s006",
+      "title": "Anlıyorsun Değil mi",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s007",
+      "title": "Arkadaşım Eşek",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s008",
+      "title": "Aşk Nereden Nereye",
+      "artist": "Gripin",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s009",
+      "title": "Ateşteyim",
+      "artist": "Çelik",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s010",
+      "title": "Ay Tenli Kadın",
+      "artist": "Ufuk Beydemir",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s011",
+      "title": "Aynalı Kemer",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s012",
+      "title": "Bak",
+      "artist": "Pilli Bebek",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s013",
+      "title": "Bana Bir Masal Anlat Baba",
+      "artist": "",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s014",
+      "title": "Bekle Dedi Gitti",
+      "artist": "Duman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s015",
+      "title": "Belki Üstümüzden Bir Kuş Geçer",
+      "artist": "Yüksek Sadakat",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s016",
+      "title": "Beni Benimle Bırak",
+      "artist": "maNga",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s017",
+      "title": "Beni Sen İnandır",
+      "artist": "Pinhani",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s018",
+      "title": "Bi’ Tek Ben Anlarım",
+      "artist": "KÖFN",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s019",
+      "title": "Bir Sevmek Bin Defa Ölmek Demekmiş",
+      "artist": "Üç Hürel",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s020",
+      "title": "Bu Aşk Fazla Sana",
+      "artist": "Şebnem Ferah",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s021",
+      "title": "Bu Kalp Seni Unutur Mu",
+      "artist": "Fikret Kızılok",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s022",
+      "title": "Bu Son Olsun",
+      "artist": "Cem Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s023",
+      "title": "Bulamazsın",
+      "artist": "Perma",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s024",
+      "title": "Can Bedenden Çıkmayınca",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s025",
+      "title": "Cevapsız Sorular",
+      "artist": "maNga",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s026",
+      "title": "Ceviz Ağacı",
+      "artist": "Cem Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s027",
+      "title": "Civciv",
+      "artist": "",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s028",
+      "title": "Çanakkale",
+      "artist": "Anonim türkü",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s029",
+      "title": "Çav Bella",
+      "artist": "Cem Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s030",
+      "title": "Çöpçüler",
+      "artist": "Erkin Koray",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s031",
+      "title": "Deniz Üstü Köpürür",
+      "artist": "Cem Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s032",
+      "title": "Dönence",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s033",
+      "title": "Dünyanın En Güzel Kızı",
+      "artist": "Mavi Gri",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s034",
+      "title": "Edepsiz Komedya",
+      "artist": "Sakin",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s035",
+      "title": "Ele Güne Karşı",
+      "artist": "MFÖ",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s036",
+      "title": "Elfida",
+      "artist": "Haluk Levent",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s037",
+      "title": "Ellerimde Çiçekler",
+      "artist": "İlhan Şeşen / Grup Gündoğarken",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s038",
+      "title": "Endamın Yeter",
+      "artist": "Kıraç",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s039",
+      "title": "Eski Köprünün Altında",
+      "artist": "Duman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s040",
+      "title": "Eskimiş Senelere",
+      "artist": "Aspova",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s041",
+      "title": "Eskitilmiş",
+      "artist": "Sattas",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s042",
+      "title": "Fikrimin İnce Gülü",
+      "artist": "",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s043",
+      "title": "Fly Me to the Moon",
+      "artist": "Frank Sinatra",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s044",
+      "title": "Gel Gör Beni",
+      "artist": "Barış Akarsu",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s045",
+      "title": "Gemiler",
+      "artist": "Teoman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s046",
+      "title": "Gidiyorum",
+      "artist": "Kıraç",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s047",
+      "title": "Gülpembe",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s048",
+      "title": "Halhal",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s049",
+      "title": "Hayal Et Sevgilim",
+      "artist": "İrem",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s050",
+      "title": "Haydi Gel İçelim",
+      "artist": "Yüksek Sadakat",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s051",
+      "title": "Her Şeyi Yak",
+      "artist": "Duman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s052",
+      "title": "Islak Islak",
+      "artist": "Barış Akarsu / Cem Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s053",
+      "title": "İçimde Ölen Biri Var",
+      "artist": "Can Gox / Ahmet Kaya",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s054",
+      "title": "İncir",
+      "artist": "İlyas Yalçıntaş",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s055",
+      "title": "İntihaşk",
+      "artist": "Onur Can Özcan",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s056",
+      "title": "İstanbul'da Sonbahar",
+      "artist": "Teoman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s057",
+      "title": "Kalbimin Tek Sahibine",
+      "artist": "İrem Derici",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s058",
+      "title": "Kara Sevda",
+      "artist": "Barış Manço",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s059",
+      "title": "Kendine İyi Bak",
+      "artist": "Ahmet Kaya",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s060",
+      "title": "Kerkük Zindanı",
+      "artist": "Cem Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s061",
+      "title": "Kum Gibi",
+      "artist": "Ahmet Kaya",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s062",
+      "title": "Kumralım",
+      "artist": "Yaşar",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s063",
+      "title": "Kupa Kızı Sinek Valesi",
+      "artist": "Teoman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s064",
+      "title": "Kurşun Adres Sormaz Ki",
+      "artist": "Kenan Doğulu",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s065",
+      "title": "Mavi",
+      "artist": "Barış Akarsu",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s066",
+      "title": "Mavi Duvar",
+      "artist": "Haramiler",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s067",
+      "title": "Mevsim Rüzgarları",
+      "artist": "Teoman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s068",
+      "title": "Mor Yazma",
+      "artist": "Umut Kaya",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s069",
+      "title": "Müzik Kutusu",
+      "artist": "Emir Can İğrek",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s070",
+      "title": "Ölmekten Beter",
+      "artist": "Barış Yüksek Kaya",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s071",
+      "title": "Öyle Bir Geçer Zaman Ki",
+      "artist": "Erkin Koray",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s072",
+      "title": "Paramparça",
+      "artist": "Teoman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s073",
+      "title": "Riptide",
+      "artist": "Vance Joy",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s074",
+      "title": "Rüzgar",
+      "artist": "Barış Akarsu",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s075",
+      "title": "Sakinleştim",
+      "artist": "Pinhani",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s076",
+      "title": "Sarılırım Birine",
+      "artist": "",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s077",
+      "title": "Saydım",
+      "artist": "Ogün Sanlısoy",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s078",
+      "title": "Sen Ağlama",
+      "artist": "Badem",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s079",
+      "title": "Sen Benim Şarkılarımsın",
+      "artist": "Grup Gündoğarken",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s080",
+      "title": "Senden Daha Güzel",
+      "artist": "Duman",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s081",
+      "title": "Seni Dert Etmeler",
+      "artist": "Madrigal",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s082",
+      "title": "Seni Her Gördüğümde",
+      "artist": "Erkin Koray",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s083",
+      "title": "Sevdik Sevdalandık",
+      "artist": "Reyhan Karaca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s084",
+      "title": "Sigara",
+      "artist": "Şebnem Ferah",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s085",
+      "title": "Sil Baştan",
+      "artist": "Şebnem Ferah",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s086",
+      "title": "Sözlerimi Geri Alamam",
+      "artist": "Bulutsuzluk Özlemi",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s087",
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s088",
+      "title": "Tutamıyorum Zamanı",
+      "artist": "Kenan Doğulu",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s089",
+      "title": "Unutama Beni",
+      "artist": "Esmeray",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s090",
+      "title": "Unuttun mu Beni",
+      "artist": "Sezen Aksu / Tuğkan",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s091",
+      "title": "Yağmurlar",
+      "artist": "Şebnem Ferah",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s092",
+      "title": "Yanarım",
+      "artist": "Sertab Erener",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s093",
+      "title": "Yapma N'olursun",
+      "artist": "Dolu Kadehi Ters Tut",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s094",
+      "title": "Yıldızlara Bak",
+      "artist": "Yaşlı Amca",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s095",
+      "title": "Yıldızların Altında",
+      "artist": "",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s096",
+      "title": "Yıllar Sonra",
+      "artist": "Kıraç",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    },
+    {
+      "id": "s097",
+      "title": "Yollarda Bulurum Seni",
+      "artist": "Haluk Levent",
+      "status": "known",
+      "chords": "",
+      "notes": "",
+      "source": "",
+      "capo": 0
+    }
+  ]
+}
